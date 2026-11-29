@@ -1,7 +1,8 @@
-/* This is the external CSS file that styles the HTML page.
- It contains various CSS rules and properties that define the appearance and
-  layout of the elements on the page. */
-/* who wins inline , internal or external  */
+
+/* ---------- Reset ---------- */
+* {
+    box-sizing: border-box;    /* width includes padding and border */
+}
 html {
     font-size: 16px;    /* 1rem = 16px across the whole site */
 }
@@ -12,6 +13,7 @@ body {
     font-size: 1rem;
     line-height: 1.7;      /* each line gets 1.7 times the text height */
 }
+
 
 h1 {
     color: #0f766e;
@@ -32,6 +34,42 @@ h3 {
     color: hsl(175, 77%, 26%);
     font-size: 1.3rem;      /* about 21px */
 }
+/* ---------- Layout ---------- */
+main {
+    max-width: 880px;
+    margin: 0 auto;           /* auto left and right centres the column */
+    padding: 0 1.25rem;
+}
+
+header {
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+nav ul {
+    list-style: none;         /* removes the dots */
+    margin: 0;
+    padding: 0;               /* removes the default left indent */
+}
+
+nav li {
+    display: inline;          /* puts the menu items on one line */
+}
+
+nav a {
+    display: inline-block;    /* lets the links keep their padding */
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    border: 2px solid #0f766e;
+    border-radius: 6px;
+}
+
 a {
     color: #0f766e;
     text-decoration: none;       /* no underline */
