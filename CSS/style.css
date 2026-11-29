@@ -45,3 +45,30 @@ blockquote {
 code, pre {
     font-family: Consolas, 'Courier New', monospace;
 }
+/* ---------- Components ---------- */
+.tagline {
+    text-align: center;
+    font-size: 1.15rem;
+    color: #64748b;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #0f766e;
+    color: white;
+    font-family: inherit;       /* buttons ignore the page font unless told to inherit */
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #64748b;
+}
+
+.card {
+    background-color: white;
+}
+#contact {
+    background-color: #e6f2f0;     /* pale teal tint */
+}
