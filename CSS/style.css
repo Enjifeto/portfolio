@@ -137,3 +137,36 @@ a[href^="tel"]::before {
 a[download]::before {
     content: "📥 ";
 }
+/* ---------- Link states ---------- */
+a:link {
+    color: #0f766e;
+}
+
+a:visited {
+    color: #7c3aed;               /* violet for pages you've seen */
+}
+
+a:hover {
+    color: hsl(12, 80%, 48%);     /* deeper coral */
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b91c1c;               /* red while the mouse button is held down */
+}
+.btn:hover {
+    background-color: #0b5a54;    /* darker teal */
+}
+
+.btn-secondary:hover {
+    background-color: #475569;    /* darker slate */
+}
+/* first step of every ordered list */
+ol li:first-child {
+    font-weight: 700;
+}
+
+/* shade every other table row */
+tbody tr:nth-child(odd) {
+    background-color: #e6f2f0;
+}
