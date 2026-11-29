@@ -2,7 +2,9 @@
  It contains various CSS rules and properties that define the appearance and
   layout of the elements on the page. */
 /* who wins inline , internal or external  */
-
+html {
+    font-size: 16px;    /* 1rem = 16px across the whole site */
+}
 body {
     background-color: #f5f7f4;
     color: #1e293b;                  /* hex */
@@ -10,17 +12,16 @@ body {
 }
 
 h1 {
-    color: #0f766e;                  /* hex */
+    color: #0f766e;
+    font-size: 2.75rem;     /* 44px */
 }
 
 h2 {
-    color: rgb(15, 118, 110);        /* same teal, written as RGB */
+    color: rgb(15, 118, 110);
+    font-size: 1.9rem;      /* about 30px */
 }
 
 h3 {
-    color: hsl(175, 77%, 26%);       /* same teal, written as HSL */
-}
-
-mark {
-    background-color: rgba(234, 96, 62, 0.3);   /* see-through coral */
+    color: hsl(175, 77%, 26%);
+    font-size: 1.3rem;      /* about 21px */
 }
