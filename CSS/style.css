@@ -2,12 +2,23 @@
  It contains various CSS rules and properties that define the appearance and
   layout of the elements on the page. */
 /* who wins inline , internal or external  */
+
+body{
+    background-color: rgb(143, 143, 151);
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* color formatting  */
+/* 1.Named  */
 h1{
     color:green;
     text-align:left;
 
 }
-body{
-    background-color: rgb(143, 143, 151);
-    font-family: Arial, Helvetica, sans-serif;
+h2{
+    color:rgb(123,23,45)
+   
 }
+h3{
+     color:rgba(34,45,78,0.5);
+}
+
