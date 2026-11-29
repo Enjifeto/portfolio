@@ -3,22 +3,24 @@
   layout of the elements on the page. */
 /* who wins inline , internal or external  */
 
-body{
-    background-color: rgb(143, 143, 151);
-    font-family: Arial, Helvetica, sans-serif;
-}
-/* color formatting  */
-/* 1.Named  */
-h1{
-    color:green;
-    text-align:left;
-
-}
-h2{
-    color:rgb(123,23,45)
-   
-}
-h3{
-     color:rgba(34,45,78,0.5);
+body {
+    background-color: #f5f7f4;
+    color: #1e293b;                  /* hex */
+    font-family: Arial, sans-serif;
 }
 
+h1 {
+    color: #0f766e;                  /* hex */
+}
+
+h2 {
+    color: rgb(15, 118, 110);        /* same teal, written as RGB */
+}
+
+h3 {
+    color: hsl(175, 77%, 26%);       /* same teal, written as HSL */
+}
+
+mark {
+    background-color: rgba(234, 96, 62, 0.3);   /* see-through coral */
+}
