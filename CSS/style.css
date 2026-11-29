@@ -15,15 +15,33 @@ body {
 
 h1 {
     color: #0f766e;
-    font-size: 2.75rem;     /* 44px */
+    font-size: 2.75rem;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 1px 3px 6px rgba(15, 23, 42, 0.25);
 }
 
 h2 {
     color: rgb(15, 118, 110);
-    font-size: 1.9rem;      /* about 30px */
+    font-size: 1.9rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
 }
-
 h3 {
     color: hsl(175, 77%, 26%);
     font-size: 1.3rem;      /* about 21px */
+}
+a {
+    color: #0f766e;
+    text-decoration: none;       /* no underline */
+}
+
+blockquote {
+    font-size: 1.25em;           /* 1.25 times its parent's size */
+    font-style: italic;
+}
+
+code, pre {
+    font-family: Consolas, 'Courier New', monospace;
 }
