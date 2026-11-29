@@ -289,3 +289,25 @@ select,
 textarea {
     padding: 0.4rem;
 }
+/* ---------- Tables ---------- */
+table {
+    border-collapse: collapse;    /* one line between cells, like cellspacing="0" */
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #cbd5e1;    /* replaces border="1" */
+    padding: 0.5rem 0.8rem;       /* replaces cellpadding */
+}
+
+caption {
+    font-weight: 700;
+    padding: 0.6rem;
+}
+
+/* ---------- Lists ---------- */
+ul ul {
+    list-style-type: circle;      /* replaces type on the nested lists */
+}
